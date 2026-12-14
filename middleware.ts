@@ -21,7 +21,8 @@ export async function middleware(req: NextRequest) {
     return res
   }
 
-  if (pathname === '/cookies') {
+  // `/blueprint` is a public service blueprint so it can be shared in previews without a sign-in.
+  if (pathname === '/cookies' || pathname === '/blueprint') {
     return res
   }
 
