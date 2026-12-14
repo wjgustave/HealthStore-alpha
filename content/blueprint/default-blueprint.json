@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "eyebrow": "HealthStore · living blueprint · lo-fi",
+  "title": "From supplier interest to patient onboarding: the technology at each step",
+  "subtitle": "Each frame is a clickable stand-in for the real screen. Pick a stage to see who acts and what is handed on.",
+  "stages": [
+    {
+      "id": "support-site",
+      "tabLabel": "Support site",
+      "stageName": "Service support web page",
+      "frame": "browser",
+      "address": "[support site URL]",
+      "mock": "support-site",
+      "image": null,
+      "imageAlt": "",
+      "imageFit": "cover",
+      "hint": "Scroll the page",
+      "whoActs": "Supplier (and curious commissioners)",
+      "technology": "Public content site",
+      "handsOn": "Supplier finds route → raises interest"
+    },
+    {
+      "id": "servicenow-eoi",
+      "tabLabel": "ServiceNow EOI",
+      "stageName": "ServiceNow: supplier expression of interest",
+      "frame": "laptop",
+      "address": "",
+      "mock": "servicenow-eoi",
+      "image": null,
+      "imageAlt": "",
+      "imageFit": "cover",
+      "hint": "Click Submit",
+      "whoActs": "Supplier; HealthStore onboarding team",
+      "technology": "ServiceNow request form and workflow",
+      "handsOn": "Assessed and listed → discoverable in store"
+    },
+    {
+      "id": "commissioning-store",
+      "tabLabel": "Commissioning store",
+      "stageName": "Commissioning store",
+      "frame": "desktop",
+      "address": "",
+      "mock": "commissioning-store",
+      "image": null,
+      "imageAlt": "",
+      "imageFit": "cover",
+      "hint": "Click a product",
+      "whoActs": "Commissioner (ICB / neighbourhood)",
+      "technology": "HealthStore commissioning store",
+      "handsOn": "Commissioned → deployment begins"
+    },
+    {
+      "id": "deployment-toolkit",
+      "tabLabel": "Deployment toolkit",
+      "stageName": "Deployment toolkit",
+      "frame": "browser",
+      "address": "[toolkit URL]",
+      "mock": "deployment-toolkit",
+      "image": null,
+      "imageAlt": "",
+      "imageFit": "cover",
+      "hint": "Tick the steps",
+      "whoActs": "Commissioner, provider, supplier",
+      "technology": "Deployment toolkit (guidance + checklist)",
+      "handsOn": "Deployed locally → referrals open"
+    },
+    {
+      "id": "patient-onboarding",
+      "tabLabel": "Patient onboarding",
+      "stageName": "Patient onboarding (mobile)",
+      "frame": "phone",
+      "address": "",
+      "mock": "patient-onboarding",
+      "image": null,
+      "imageAlt": "",
+      "imageFit": "cover",
+      "hint": "Click through 3 screens",
+      "whoActs": "Patient, referring clinician",
+      "technology": "Supplier app / NHS App entry point",
+      "handsOn": "Patient active → clinician dashboard (board 1)"
+    }
+  ]
+}
